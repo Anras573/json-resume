@@ -32,7 +32,8 @@
       "position": "Senior Software Engineer",
       "url": "https://www.lego.com/",
       "startDate": "2024-12-01",
-      "summary": "Working on the Creative Work Management platform, focused on AI-powered tooling for marketing and campaign operations. Drove architecture decisions, led cross-team technical initiatives, and raised the technical bar of the team through mentoring and knowledge sharing.",
+      "endDate": "2026-11-30",
+      "summary": "Worked on the Creative Work Management platform, focused on AI-powered tooling for marketing and campaign operations. Drove architecture decisions, led cross-team technical initiatives, and raised the technical bar of the team through mentoring and knowledge sharing.",
       "highlights": [
         "Led end-to-end delivery of Smart Briefing from architecture design through production deployment on AWS, covering AI-driven brief generation, deliverable predictions, schema versioning, and infrastructure provisioning.",
         "Authored ADR-001, defining a JSONB-based storage-agnostic model for deliverable predictions with field-level reasoning and schema versioning.",
